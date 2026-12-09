@@ -1,0 +1,843 @@
+
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080f20">
+
+<title>NorthSky Affiliate Deals | Best VPNs, Travel Apps & Software Reviews 2026</title>
+
+<meta name="description" content="Discover VPNs, travel technology, software and online tools. Explore reviews, comparisons and affiliate deals from NorthSky Reviews.">
+
+<meta property="og:title" content="NorthSky Reviews | Technology Deals">
+<meta property="og:description" content="Discover better technology, software, VPNs and travel tools.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://northsky-reviews.vercel.app/">
+
+<link rel="canonical" href="https://northsky-reviews.vercel.app/">
+
+<style>
+:root {
+  --blue:#2563eb;
+  --navy:#080f20;
+  --dark:#0f172a;
+  --muted:#64748b;
+  --border:#e2e8f0;
+  --light:#f8fafc;
+  --white:#fff;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--dark);
+  background:var(--light);
+  line-height:1.6;
+}
+
+a { text-decoration:none; }
+
+.container {
+  width:min(1150px,90%);
+  margin:auto;
+}
+
+/* NAVIGATION */
+
+header {
+  background:var(--navy);
+  color:white;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.navbar {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  color:white;
+  font-size:24px;
+  font-weight:900;
+  letter-spacing:-1px;
+}
+
+.logo span { color:#60a5fa; }
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+
+.nav-links a {
+  color:#cbd5e1;
+  font-size:14px;
+  font-weight:600;
+}
+
+.nav-links a:hover { color:white; }
+
+/* DISCLOSURE */
+
+.disclosure {
+  padding:10px 20px;
+  background:white;
+  color:#64748b;
+  border-bottom:1px solid var(--border);
+  text-align:center;
+  font-size:12px;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    radial-gradient(circle at 75% 20%,rgba(37,99,235,.4),transparent 40%),
+    linear-gradient(135deg,#020617,#172554,#1e40af);
+  color:white;
+  padding:100px 20px;
+}
+
+.hero-content {
+  max-width:850px;
+  margin:auto;
+}
+
+.pill {
+  display:inline-block;
+  border:1px solid rgba(147,197,253,.3);
+  background:rgba(59,130,246,.15);
+  color:#bfdbfe;
+  border-radius:30px;
+  padding:8px 16px;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+.hero h1 {
+  font-size:clamp(38px,6vw,65px);
+  line-height:1.1;
+  letter-spacing:-2px;
+  margin-top:25px;
+}
+
+.hero p {
+  max-width:720px;
+  color:#dbeafe;
+  font-size:19px;
+  margin-top:22px;
+}
+
+.buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+  margin-top:32px;
+}
+
+.btn {
+  display:inline-block;
+  padding:14px 23px;
+  border-radius:10px;
+  font-weight:bold;
+  font-size:14px;
+  transition:.2s;
+}
+
+.btn:hover { transform:translateY(-3px); }
+
+.btn-primary {
+  background:white;
+  color:#172554;
+}
+
+.btn-outline {
+  border:1px solid rgba(255,255,255,.35);
+  color:white;
+}
+
+/* SECTIONS */
+
+.section {
+  padding:85px 0;
+}
+
+.section-heading {
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 45px;
+}
+
+.section-heading h2 {
+  font-size:clamp(29px,4vw,40px);
+  font-weight:900;
+  letter-spacing:-1px;
+}
+
+.section-heading p {
+  margin-top:13px;
+  color:var(--muted);
+}
+
+.section-label {
+  display:block;
+  color:var(--blue);
+  font-size:12px;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  margin-bottom:12px;
+}
+
+/* PRODUCT CARDS */
+
+.deals-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+
+.deal-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:30px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  box-shadow:0 5px 20px rgba(15,23,42,.04);
+  transition:.25s;
+}
+
+.deal-card:hover {
+  transform:translateY(-5px);
+  border-color:#93c5fd;
+  box-shadow:0 15px 35px rgba(15,23,42,.09);
+}
+
+.card-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.badge {
+  background:#eff6ff;
+  color:#1d4ed8;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:10px;
+  font-weight:900;
+  text-transform:uppercase;
+}
+
+.rating {
+  color:#d97706;
+  font-size:14px;
+  font-weight:bold;
+}
+
+.deal-card h3 {
+  font-size:27px;
+  margin-top:23px;
+}
+
+.category {
+  color:var(--blue);
+  font-size:13px;
+  font-weight:bold;
+}
+
+.description {
+  color:var(--muted);
+  margin-top:15px;
+  font-size:15px;
+}
+
+.features {
+  list-style:none;
+  margin-top:22px;
+  padding-top:20px;
+  border-top:1px solid var(--border);
+}
+
+.features li {
+  display:flex;
+  gap:10px;
+  margin-bottom:12px;
+  font-size:14px;
+  color:#334155;
+}
+
+.tick {
+  color:#059669;
+  font-weight:bold;
+}
+
+.card-actions {
+  display:flex;
+  gap:10px;
+  margin-top:25px;
+}
+
+.card-actions a {
+  flex:1;
+  text-align:center;
+  padding:12px;
+  border-radius:9px;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.claim {
+  background:var(--blue);
+  color:white;
+}
+
+.claim:hover { background:#1d4ed8; }
+
+.review {
+  border:1px solid var(--border);
+  color:#334155;
+}
+
+.review:hover { background:var(--light); }
+
+/* COMPARISON */
+
+.comparison {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.comparison-heading {
+  padding:25px;
+  border-bottom:1px solid var(--border);
+}
+
+.comparison-heading h2 { font-size:23px; }
+
+.comparison-heading p {
+  color:var(--muted);
+  font-size:14px;
+  margin-top:5px;
+}
+
+.table-wrap { overflow-x:auto; }
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  text-align:left;
+  font-size:13px;
+  min-width:650px;
+}
+
+th {
+  background:#f8fafc;
+  color:#64748b;
+  text-transform:uppercase;
+  font-size:11px;
+}
+
+td,th {
+  padding:17px 20px;
+  border-bottom:1px solid var(--border);
+}
+
+td { color:#475569; }
+
+td:first-child {
+  color:#0f172a;
+  font-weight:bold;
+}
+
+.table-link {
+  color:var(--blue);
+  font-weight:bold;
+}
+
+/* TRUST SECTION */
+
+.trust-section {
+  background:#eff6ff;
+  padding:65px 20px;
+  text-align:center;
+}
+
+.trust-section h2 {
+  font-size:30px;
+}
+
+.trust-section p {
+  max-width:750px;
+  margin:15px auto 0;
+  color:#475569;
+}
+
+/* FOOTER */
+
+footer {
+  background:var(--navy);
+  color:#cbd5e1;
+  padding:50px 0;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.footer-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  font-size:13px;
+}
+
+.footer-links a { color:#cbd5e1; }
+
+.footer-links a:hover { color:white; }
+
+.footer-disclosure {
+  max-width:850px;
+  margin:35px auto 0;
+  border-top:1px solid rgba(255,255,255,.12);
+  padding-top:25px;
+  font-size:12px;
+  color:#94a3b8;
+  text-align:center;
+}
+
+.copyright {
+  text-align:center;
+  margin-top:25px;
+  font-size:12px;
+  color:#94a3b8;
+}
+
+@media(max-width:750px) {
+  .deals-grid { grid-template-columns:1fr; }
+
+  .nav-links {
+    gap:12px;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+  }
+
+  .section { padding:60px 0; }
+}
+
+@media(max-width:500px) {
+  .navbar {
+    flex-direction:column;
+    padding:17px 0;
+  }
+
+  .nav-links {
+    justify-content:center;
+    gap:15px;
+  }
+
+  .nav-links a { font-size:12px; }
+
+  .hero { padding:75px 15px; }
+
+  .card-actions { flex-direction:column; }
+
+  .footer-inner {
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .footer-links { justify-content:center; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP DISCLOSURE -->
+
+<div class="disclosure">
+NorthSky Reviews is reader-supported. We may earn an affiliate commission when you purchase through our links, at no extra cost to you.
+</div>
+
+<!-- HEADER -->
+
+<header>
+<div class="container navbar">
+
+<a href="#" class="logo">NorthSky <span>Reviews.</span></a>
+
+<nav class="nav-links">
+<a href="#deals">Deals</a>
+<a href="#comparison">Compare</a>
+<a href="https://northsky-reviews.vercel.app/reviews">Reviews</a>
+<a href="https://northsky-reviews.vercel.app/">Main Website</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container hero-content">
+
+<span class="pill">✦ NORTHSKY EXCLUSIVE DEALS · 2026</span>
+
+<h1>
+Best Software, VPNs & Technology Deals Reviewed
+</h1>
+
+<p>
+We explore, test and compare technology products to help
+you discover better software, stronger privacy protection,
+and smarter online solutions.
+</p>
+
+<div class="buttons">
+<a href="#deals" class="btn btn-primary">Explore Top Deals →</a>
+
+<a href="https://northsky-reviews.vercel.app/reviews"
+class="btn btn-outline">Read Full Reviews</a>
+
+<a href="https://northsky-reviews.vercel.app/comparisons"
+class="btn btn-outline">Compare Products</a>
+</div>
+
+</div>
+</section>
+
+<!-- DEALS -->
+
+<section class="section" id="deals">
+<div class="container">
+
+<div class="section-heading">
+<span class="section-label">Our recommendations</span>
+<h2>Featured Technology Deals</h2>
+<p>
+Explore our recommended platforms for online security,
+password management and international travel.
+</p>
+</div>
+
+<div class="deals-grid">
+
+<!-- NORDVPN -->
+
+<article class="deal-card">
+<div>
+
+<div class="card-top">
+<span class="badge">Editor's Choice</span>
+<span class="rating">★★★★★ 4.9/5</span>
+</div>
+
+<h3>NordVPN</h3>
+<div class="category">VPN & Security</div>
+
+<p class="description">
+A VPN service focused on online privacy, encrypted
+connections, streaming access and digital security.
+</p>
+
+<ul class="features">
+<li><span class="tick">✓</span> High-speed VPN servers worldwide</li>
+<li><span class="tick">✓</span> Threat Protection features</li>
+<li><span class="tick">✓</span> Streaming support</li>
+<li><span class="tick">✓</span> Multiple simultaneous connections</li>
+</ul>
+
+</div>
+
+<div class="card-actions">
+<a class="claim"
+href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=YOUR_NORDVPN_AFFILIATE_ID"
+target="_blank" rel="nofollow sponsored noopener noreferrer">
+Claim Deal →
+</a>
+
+<a class="review"
+href="https://northsky-reviews.vercel.app/reviews/nordvpn">
+Read Review
+</a>
+</div>
+</article>
+
+<!-- NORDPASS -->
+
+<article class="deal-card">
+<div>
+
+<div class="card-top">
+<span class="badge">Best Security Tool</span>
+<span class="rating">★★★★★ 4.8/5</span>
+</div>
+
+<h3>NordPass</h3>
+<div class="category">Password Manager</div>
+
+<p class="description">
+Store passwords, create stronger credentials and
+protect your online accounts with encrypted password management.
+</p>
+
+<ul class="features">
+<li><span class="tick">✓</span> Encrypted password and passkey vault</li>
+<li><span class="tick">✓</span> Secure credential sharing</li>
+<li><span class="tick">✓</span> Multi-device synchronization</li>
+<li><span class="tick">✓</span> Password health monitoring</li>
+</ul>
+
+</div>
+
+<div class="card-actions">
+<a class="claim"
+href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=YOUR_NORDPASS_AFFILIATE_ID"
+target="_blank" rel="nofollow sponsored noopener noreferrer">
+Claim Deal →
+</a>
+
+<a class="review"
+href="https://northsky-reviews.vercel.app/reviews/nordpass">
+Read Review
+</a>
+</div>
+</article>
+
+<!-- SAILY -->
+
+<article class="deal-card">
+<div>
+
+<div class="card-top">
+<span class="badge">Best Travel eSIM</span>
+<span class="rating">★★★★☆ 4.7/5</span>
+</div>
+
+<h3>Saily</h3>
+<div class="category">Travel Technology</div>
+
+<p class="description">
+An eSIM service for travellers who need convenient
+mobile data while exploring international destinations.
+</p>
+
+<ul class="features">
+<li><span class="tick">✓</span> Digital eSIM activation</li>
+<li><span class="tick">✓</span> International data plans</li>
+<li><span class="tick">✓</span> No physical SIM swapping</li>
+<li><span class="tick">✓</span> Convenient travel connectivity</li>
+</ul>
+
+</div>
+
+<div class="card-actions">
+<a class="claim"
+href="https://go.saily.site/aff_c?offer_id=101&aff_id=YOUR_SAILY_AFFILIATE_ID"
+target="_blank" rel="nofollow sponsored noopener noreferrer">
+Claim Deal →
+</a>
+
+<a class="review"
+href="https://northsky-reviews.vercel.app/reviews/saily">
+Read Review
+</a>
+</div>
+</article>
+
+<!-- FEATURED SOFTWARE -->
+
+<article class="deal-card">
+<div>
+
+<div class="card-top">
+<span class="badge">Technology Picks</span>
+<span class="rating">Explore Reviews</span>
+</div>
+
+<h3>Featured Software</h3>
+<div class="category">Software & Productivity</div>
+
+<p class="description">
+Explore our technology guides, software comparisons
+and recommended digital productivity tools.
+</p>
+
+<ul class="features">
+<li><span class="tick">✓</span> Software reviews</li>
+<li><span class="tick">✓</span> Feature comparisons</li>
+<li><span class="tick">✓</span> Pricing analysis</li>
+<li><span class="tick">✓</span> Technology buying guides</li>
+</ul>
+
+</div>
+
+<div class="card-actions">
+<a class="claim"
+href="https://northsky-reviews.vercel.app/reviews">
+Explore Tools →
+</a>
+
+<a class="review"
+href="https://northsky-reviews.vercel.app/">
+Visit Website
+</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- COMPARISON -->
+
+<section class="section" id="comparison">
+<div class="container">
+
+<div class="comparison">
+
+<div class="comparison-heading">
+<h2>Quick Deal Comparison</h2>
+<p>Compare our featured technology recommendations.</p>
+</div>
+
+<div class="table-wrap">
+<table>
+
+<thead>
+<tr>
+<th>Product</th>
+<th>Category</th>
+<th>Best For</th>
+<th>Rating</th>
+<th>Review</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>NordVPN</td>
+<td>VPN & Security</td>
+<td>Streaming & Privacy</td>
+<td>4.9/5</td>
+<td><a class="table-link" href="https://northsky-reviews.vercel.app/reviews/nordvpn">Read →</a></td>
+</tr>
+
+<tr>
+<td>NordPass</td>
+<td>Password Manager</td>
+<td>Password Security</td>
+<td>4.8/5</td>
+<td><a class="table-link" href="https://northsky-reviews.vercel.app/reviews/nordpass">Read →</a></td>
+</tr>
+
+<tr>
+<td>Saily</td>
+<td>Travel eSIM</td>
+<td>International Travel</td>
+<td>4.7/5</td>
+<td><a class="table-link" href="https://northsky-reviews.vercel.app/reviews/saily">Read →</a></td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TRUST -->
+
+<section class="trust-section">
+<div class="container">
+
+<span class="section-label">NorthSky Reviews</span>
+
+<h2>Make smarter technology decisions.</h2>
+
+<p>
+Our goal is to help readers understand technology,
+compare available options and make informed purchasing decisions.
+Some links are affiliate links, and we clearly disclose
+when we may earn a commission.
+</p>
+
+<div class="buttons" style="justify-content:center">
+<a href="https://northsky-reviews.vercel.app/reviews"
+class="btn btn-primary" style="background:#2563eb;color:white">
+Explore All Reviews →
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-inner">
+
+<a href="#" class="logo">NorthSky <span>Reviews.</span></a>
+
+<div class="footer-links">
+<a href="https://northsky-reviews.vercel.app/">Home</a>
+<a href="https://northsky-reviews.vercel.app/reviews">Reviews</a>
+<a href="https://northsky-reviews.vercel.app/comparisons">Comparisons</a>
+<a href="https://northsky-reviews.vercel.app/authors/northsky-team">About the Author</a>
+</div>
+
+</div>
+
+<div class="footer-disclosure">
+<strong>Affiliate Disclosure</strong>
+<br><br>
+NorthSky Reviews participates in affiliate marketing programs.
+We may earn a commission when you purchase through qualifying
+links on this website, at no additional cost to you.
+Affiliate relationships do not guarantee positive reviews
+or recommendations. Product ratings and claims should be
+supported by actual research and testing.
+</div>
+
+<div class="copyright">
+© <span id="year"></span> NorthSky Reviews. All rights reserved.
+</div>
+
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+  </html>
+  
