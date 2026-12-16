@@ -5,7 +5,7 @@ Welcome to NorthSky Reviews, an independent technology and digital product revie
 
 Our goal is to make technology easier to understand through product reviews, comparisons, recommendations and carefully researched buying guides.
 
-🌐 Website: https://northsky-reviews.vercel.app/
+🌐 Website:https://goldylox752.github.io/NorthSky-Reviews/
 
 🚀 What We Cover
 
