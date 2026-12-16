@@ -1,0 +1,719 @@
+HTML
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080f20">
+
+<title>Technology Reviews | NorthSky Reviews</title>
+
+<meta name="description" content="Explore NorthSky Reviews technology reviews, including NordVPN, NordPass, Saily and other digital products. Compare features, benefits and services.">
+
+<link rel="canonical" href="https://goldylox752.github.io/NorthSky-Reviews/reviews/">
+
+<meta property="og:title" content="Technology Reviews | NorthSky Reviews">
+<meta property="og:description" content="Independent technology reviews, comparisons and digital product guides.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://goldylox752.github.io/NorthSky-Reviews/reviews/">
+
+<style>
+:root {
+  --blue:#2563eb;
+  --navy:#080f20;
+  --dark:#0f172a;
+  --muted:#64748b;
+  --border:#e2e8f0;
+  --light:#f8fafc;
+  --white:#fff;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--dark);
+  background:var(--light);
+  line-height:1.6;
+}
+
+a {
+  text-decoration:none;
+}
+
+.container {
+  width:min(1150px,90%);
+  margin:auto;
+}
+
+/* HEADER */
+
+header {
+  background:var(--navy);
+  color:white;
+}
+
+.navbar {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  color:white;
+  font-size:24px;
+  font-weight:900;
+  letter-spacing:-1px;
+}
+
+.logo span {
+  color:#60a5fa;
+}
+
+.nav-links {
+  display:flex;
+  gap:24px;
+  flex-wrap:wrap;
+}
+
+.nav-links a {
+  color:#cbd5e1;
+  font-size:14px;
+  font-weight:bold;
+}
+
+.nav-links a:hover {
+  color:white;
+}
+
+/* DISCLOSURE */
+
+.disclosure {
+  background:white;
+  color:#64748b;
+  text-align:center;
+  padding:11px 15px;
+  font-size:12px;
+  border-bottom:1px solid var(--border);
+}
+
+/* HERO */
+
+.hero {
+  background:
+    radial-gradient(circle at 75% 20%,rgba(37,99,235,.4),transparent 40%),
+    linear-gradient(135deg,#020617,#172554,#1e40af);
+  color:white;
+  padding:90px 20px;
+  text-align:center;
+}
+
+.hero-content {
+  max-width:850px;
+  margin:auto;
+}
+
+.pill {
+  display:inline-block;
+  padding:8px 16px;
+  background:rgba(59,130,246,.2);
+  color:#bfdbfe;
+  border:1px solid rgba(147,197,253,.3);
+  border-radius:30px;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+.hero h1 {
+  font-size:clamp(36px,6vw,60px);
+  line-height:1.1;
+  margin-top:25px;
+  letter-spacing:-2px;
+}
+
+.hero p {
+  max-width:700px;
+  margin:22px auto 0;
+  color:#dbeafe;
+  font-size:18px;
+}
+
+.hero-buttons {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:13px;
+  margin-top:30px;
+}
+
+.btn {
+  display:inline-block;
+  padding:13px 22px;
+  border-radius:9px;
+  font-weight:bold;
+  font-size:14px;
+  transition:.2s;
+}
+
+.btn:hover {
+  transform:translateY(-3px);
+}
+
+.btn-white {
+  background:white;
+  color:#172554;
+}
+
+.btn-outline {
+  border:1px solid rgba(255,255,255,.4);
+  color:white;
+}
+
+/* SECTION */
+
+.section {
+  padding:80px 0;
+}
+
+.section-heading {
+  max-width:720px;
+  text-align:center;
+  margin:0 auto 45px;
+}
+
+.section-label {
+  display:block;
+  color:var(--blue);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:12px;
+  font-weight:900;
+  margin-bottom:12px;
+}
+
+.section-heading h2 {
+  font-size:clamp(28px,4vw,40px);
+  letter-spacing:-1px;
+}
+
+.section-heading p {
+  color:var(--muted);
+  margin-top:12px;
+}
+
+/* REVIEW CARDS */
+
+.review-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+
+.review-card {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 5px 20px rgba(15,23,42,.04);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:.25s;
+}
+
+.review-card:hover {
+  transform:translateY(-5px);
+  border-color:#93c5fd;
+  box-shadow:0 15px 35px rgba(15,23,42,.08);
+}
+
+.card-top {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.badge {
+  background:#eff6ff;
+  color:#1d4ed8;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:10px;
+  font-weight:900;
+  text-transform:uppercase;
+}
+
+.rating {
+  color:#d97706;
+  font-weight:bold;
+  font-size:14px;
+}
+
+.review-card h3 {
+  font-size:28px;
+  margin-top:22px;
+}
+
+.category {
+  color:var(--blue);
+  font-weight:bold;
+  font-size:13px;
+}
+
+.description {
+  color:var(--muted);
+  margin-top:14px;
+  font-size:15px;
+}
+
+.review-card h4 {
+  margin-top:22px;
+  margin-bottom:10px;
+  font-size:14px;
+}
+
+.features {
+  list-style:none;
+}
+
+.features li {
+  font-size:14px;
+  margin-bottom:9px;
+  color:#475569;
+}
+
+.pro {
+  color:#059669;
+  font-weight:bold;
+}
+
+.con {
+  color:#dc2626;
+  font-weight:bold;
+}
+
+.card-buttons {
+  display:flex;
+  gap:10px;
+  margin-top:25px;
+}
+
+.card-buttons a {
+  flex:1;
+  text-align:center;
+  padding:12px;
+  border-radius:9px;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.read-review {
+  background:var(--blue);
+  color:white;
+}
+
+.read-review:hover {
+  background:#1d4ed8;
+}
+
+.visit-brand {
+  border:1px solid var(--border);
+  color:#334155;
+}
+
+/* COMPARISON */
+
+.comparison {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.comparison-heading {
+  padding:25px;
+  border-bottom:1px solid var(--border);
+}
+
+.comparison-heading h2 {
+  font-size:23px;
+}
+
+.comparison-heading p {
+  color:var(--muted);
+  font-size:14px;
+  margin-top:5px;
+}
+
+.table-wrap {
+  overflow-x:auto;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  min-width:600px;
+  font-size:13px;
+  text-align:left;
+}
+
+th {
+  background:#f8fafc;
+  color:#64748b;
+  text-transform:uppercase;
+  font-size:11px;
+}
+
+td,th {
+  padding:17px 20px;
+  border-bottom:1px solid var(--border);
+}
+
+td:first-child {
+  color:#0f172a;
+  font-weight:bold;
+}
+
+.table-link {
+  color:var(--blue);
+  font-weight:bold;
+}
+
+/* TRUST */
+
+.trust {
+  background:#eff6ff;
+  padding:65px 20px;
+  text-align:center;
+}
+
+.trust h2 {
+  font-size:30px;
+}
+
+.trust p {
+  max-width:750px;
+  margin:15px auto;
+  color:#475569;
+}
+
+/* FOOTER */
+
+footer {
+  background:var(--navy);
+  color:#cbd5e1;
+  padding:45px 0;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.footer-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  font-size:13px;
+}
+
+.footer-links a {
+  color:#cbd5e1;
+}
+
+.footer-links a:hover {
+  color:white;
+}
+
+.footer-disclosure {
+  text-align:center;
+  border-top:1px solid rgba(255,255,255,.12);
+  margin-top:30px;
+  padding-top:25px;
+  color:#94a3b8;
+  font-size:12px;
+}
+
+.copyright {
+  text-align:center;
+  margin-top:25px;
+  font-size:12px;
+  color:#94a3b8;
+}
+
+/* MOBILE */
+
+@media(max-width:750px) {
+  .review-grid {
+    grid-template-columns:1fr;
+  }
+
+  .section {
+    padding:60px 0;
+  }
+}
+
+@media(max-width:500px) {
+  .navbar {
+    flex-direction:column;
+    padding:17px 0;
+  }
+
+  .nav-links {
+    justify-content:center;
+    gap:14px;
+  }
+
+  .nav-links a {
+    font-size:12px;
+  }
+
+  .hero {
+    padding:70px 15px;
+  }
+
+  .card-buttons {
+    flex-direction:column;
+  }
+
+  .footer-inner {
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .footer-links {
+    justify-content:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- DISCLOSURE -->
+
+<div class="disclosure">
+NorthSky Reviews is reader-supported. We may earn a commission through qualifying affiliate links at no additional cost to you.
+</div>
+
+<!-- HEADER -->
+
+<header>
+<div class="container navbar">
+
+<a href="../" class="logo">
+NorthSky <span>Reviews.</span>
+</a>
+
+<nav class="nav-links">
+<a href="../">Home</a>
+<a href="./">Reviews</a>
+<a href="../#comparison">Compare</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="hero-content">
+
+<span class="pill">NORTHSKY REVIEWS · TECHNOLOGY GUIDES</span>
+
+<h1>
+Technology Reviews You Can Explore With Confidence
+</h1>
+
+<p>
+Discover our reviews of VPN services, password managers,
+travel technology and digital tools. Explore product features,
+advantages, limitations and important buying considerations.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#reviews" class="btn btn-white">
+Explore Reviews →
+</a>
+
+<a href="../" class="btn btn-outline">
+Visit Main Website
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="section" id="reviews">
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">Explore our reviews</span>
+
+<h2>Featured Technology Reviews</h2>
+
+<p>
+Explore our featured digital products and services.
+Read about their features, potential benefits and
+important considerations before making a decision.
+</p>
+
+</div>
+
+<div class="review-grid">
+
+<!-- NORDVPN -->
+
+<article class="review-card">
+
+<div>
+
+<div class="card-top">
+<span class="badge">VPN & Security</span>
+<span class="rating">★★★★★ 4.9/5</span>
+</div>
+
+<h3>NordVPN Review</h3>
+
+<div class="category">Online Privacy & VPN</div>
+
+<p class="description">
+NordVPN is a virtual private network service offering
+encrypted internet connections, global server access
+and additional security features.
+</p>
+
+<h4>Key Features</h4>
+
+<ul class="features">
+<li><span class="pro">✓</span> Global VPN server network</li>
+<li><span class="pro">✓</span> Encrypted internet connections</li>
+<li><span class="pro">✓</span> Threat Protection features</li>
+<li><span class="pro">✓</span> Multiple supported devices</li>
+</ul>
+
+<h4>Things to Consider</h4>
+
+<ul class="features">
+<li><span class="con">•</span> Subscription pricing varies by plan.</li>
+<li><span class="con">•</span> Renewal pricing should be checked.</li>
+</ul>
+
+</div>
+
+<div class="card-buttons">
+
+<a class="read-review"
+href="./nordvpn.html">
+Read Full Review →
+</a>
+
+<a class="visit-brand"
+href="https://go.nordvpn.net/aff_c?offer_id=15&amp;aff_id=143955&amp;url_id=902"
+target="_blank"
+rel="nofollow sponsored noopener noreferrer">
+Visit NordVPN
+</a>
+
+</div>
+</article>
+
+<!-- NORDPASS -->
+
+<article class="review-card">
+
+<div>
+
+<div class="card-top">
+<span class="badge">Password Security</span>
+<span class="rating">★★★★★ 4.8/5</span>
+</div>
+
+<h3>NordPass Review</h3>
+
+<div class="category">Password Manager</div>
+
+<p class="description">
+NordPass is a password management service designed
+to help users store credentials, manage passwords
+and protect access to online accounts.
+</p>
+
+<h4>Key Features</h4>
+
+<ul class="features">
+<li><span class="pro">✓</span> Encrypted password storage</li>
+<li><span class="pro">✓</span> Password and passkey management</li>
+<li><span class="pro">✓</span> Secure credential sharing</li>
+<li><span class="pro">✓</span> Multi-device synchronization</li>
+</ul>
+
+<h4>Things to Consider</h4>
+
+<ul class="features">
+<li><span class="con">•</span> Some features depend on subscription level.</li>
+<li><span class="con">•</span> Check supported devices and plans.</li>
+</ul>
+
+</div>
+
+<div class="card-buttons">
+
+<a class="read-review"
+href="./nordpass.html">
+Read Full Review →
+</a>
+
+<a class="visit-brand"
+href="https://go.nordpass.io/aff_c?offer_id=488&amp;aff_id=143955&amp;url_id=9356"
+target="_blank"
+rel="nofollow sponsored noopener noreferrer">
+Visit NordPass
+</a>
+
+</div>
+</article>
+
+<!-- SAILY -->
+
+<article class="review-card">
+
+<div>
+
+<div class="card-top">
+<span class="badge">Travel Technology</span>
+<span class="rating">★★★★☆ 4.7/5</span>
+</div>
+
+<h3>Saily Review</h3>
+
+<div class="category">Travel eSIM</div>
+
+<p class="description">
+Saily is a travel eSIM service designed to provide
+mobile data connectivity for travellers visiting
+international destinations.
+</p>
+
+<h4>Key Features</h4>
+
+<ul class="features">
+<li><span class="pro">✓</span> Digital
